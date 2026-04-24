@@ -1,0 +1,6 @@
+# Arquivos compilados Java
+*.class
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
